@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-29 18:56 UTC, en «(Autoguardado) Cooties»
+- **Último guardado:** 2026-12-29 19:26 UTC, en «(Autoguardado) Cooties»
 - **Historia:** 61.38 %
-- **Total para el 100 %:** 53.92 %
+- **Total para el 100 %:** 54.16 %
 - **Misiones de historia hechas:** 50
 
 ## Si eres una IA
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 97 | 100 | 96.0 |
+| Tareas opcionales | 101 | 100 | 100.0 |
 | Operaciones de bandas | 19 | 39 | 48.7 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -46,7 +46,7 @@
 | Minigolf | 0 | 2 | 0 |
 | Canastas | 1 | 90 | 1.1 |
 | Contrarrelojes de dron | 0 | 42 | 0 |
-| Acrobacias | 10 | 300 | 3.3 |
+| Acrobacias | 11 | 300 | 3.7 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
 | Vehículos (modelos base) | 160 | 200 | 80.0 |
