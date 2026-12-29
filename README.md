@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-29 17:37 UTC, en «(Autoguardado) Cooties»
+- **Último guardado:** 2026-12-29 18:25 UTC, en «(Autoguardado) Cooties»
 - **Historia:** 61.38 %
 - **Total para el 100 %:** 53.92 %
 - **Misiones de historia hechas:** 50
