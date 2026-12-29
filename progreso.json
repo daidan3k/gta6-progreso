@@ -1,0 +1,1463 @@
+{
+ "guardado_utc": "2026-12-29 17:37",
+ "guardado_en": "(Autoguardado) Cooties",
+ "historia_porcentaje": 61.38,
+ "total_100_porcentaje": 53.92,
+ "lista_100": [
+  {
+   "nombre": "Historia",
+   "nombre_en_juego": "STORY COMPLETION",
+   "hecho": null,
+   "total": null,
+   "porcentaje": 61.4
+  },
+  {
+   "nombre": "Tareas opcionales",
+   "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
+   "hecho": 97,
+   "total": 100,
+   "porcentaje": 96.0
+  },
+  {
+   "nombre": "Operaciones de bandas",
+   "nombre_en_juego": "GANG OPERATIONS CLEARED",
+   "hecho": 19,
+   "total": 39,
+   "porcentaje": 48.7
+  },
+  {
+   "nombre": "Bancos completados",
+   "nombre_en_juego": "BANK JOBS FULLY COMPLETED",
+   "hecho": 4,
+   "total": 22,
+   "porcentaje": 18.2
+  },
+  {
+   "nombre": "Payday Loans completados",
+   "nombre_en_juego": "PAYDAY LOAN JOBS FULLY COMPLETED",
+   "hecho": 3,
+   "total": 7,
+   "porcentaje": 42.9
+  },
+  {
+   "nombre": "Smash 'n' Grabs",
+   "nombre_en_juego": "SMASH 'N' GRABS FULLY COMPLETED",
+   "hecho": 31,
+   "total": 34,
+   "porcentaje": 91.2
+  },
+  {
+   "nombre": "Atracos a tiendas (Stick Ups)",
+   "nombre_en_juego": "STICK UPS FULLY COMPLETED",
+   "hecho": 35,
+   "total": 50,
+   "porcentaje": 70.0
+  },
+  {
+   "nombre": "Droga vendida ($)",
+   "nombre_en_juego": "NARCOTICS FENCED",
+   "hecho": 74400,
+   "total": 100000,
+   "porcentaje": 74.4
+  },
+  {
+   "nombre": "Joyas vendidas ($)",
+   "nombre_en_juego": "JEWELRY FENCED",
+   "hecho": 208150,
+   "total": 100000,
+   "porcentaje": 100.0
+  },
+  {
+   "nombre": "Billetes marcados vendidos ($)",
+   "nombre_en_juego": "MARKED BILLS FENCED",
+   "hecho": 228810,
+   "total": 250000,
+   "porcentaje": 91.5
+  },
+  {
+   "nombre": "Cámaras acorazadas",
+   "nombre_en_juego": "VAULTS HIT",
+   "hecho": 1,
+   "total": 8,
+   "porcentaje": 12.5
+  },
+  {
+   "nombre": "Vehículos vendidos ($)",
+   "nombre_en_juego": "VEHICLES FENCED",
+   "hecho": 152250,
+   "total": 200000,
+   "porcentaje": 76.1
+  },
+  {
+   "nombre": "Colecciones de Kenton",
+   "nombre_en_juego": "KENTON SETS COMPLETED",
+   "hecho": 6,
+   "total": 5,
+   "porcentaje": 100.0
+  },
+  {
+   "nombre": "Colecciones de cartas",
+   "nombre_en_juego": "COLLECTIBLE CARD SETS FOUND",
+   "hecho": null,
+   "total": 15,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Lugares WAiNK escaneados",
+   "nombre_en_juego": "WAiNK LOCATIONS SCANNED",
+   "hecho": 0,
+   "total": 100,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Descubrimientos submarinos",
+   "nombre_en_juego": "UNDERWATER DISCOVERIES FOUND",
+   "hecho": 6,
+   "total": 33,
+   "porcentaje": 18.2
+  },
+  {
+   "nombre": "Revistas, libros y cómics",
+   "nombre_en_juego": "MAGAZINES, BOOKS & COMICS FOUND",
+   "hecho": 12,
+   "total": 30,
+   "porcentaje": 40.0
+  },
+  {
+   "nombre": "Puntos de meditación",
+   "nombre_en_juego": "MEDITATION SPOTS COMPLETED",
+   "hecho": 1,
+   "total": 15,
+   "porcentaje": 6.7
+  },
+  {
+   "nombre": "Flamencos de cocaína / playlists (1)",
+   "nombre_en_juego": "COCAINE FLAMINGOS DESTROYED or UNIQUE PLAYLISTS COMPLETED",
+   "hecho": null,
+   "total": null,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Flamencos de cocaína / playlists (2)",
+   "nombre_en_juego": "COCAINE FLAMINGOS DESTROYED or UNIQUE PLAYLISTS COMPLETED",
+   "hecho": null,
+   "total": null,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Estilos descubiertos",
+   "nombre_en_juego": "DISCOVERED STYLES",
+   "hecho": 9,
+   "total": 70,
+   "porcentaje": 12.9
+  },
+  {
+   "nombre": "Carreras ganadas",
+   "nombre_en_juego": "UNIQUE RACES WON",
+   "hecho": 2,
+   "total": 30,
+   "porcentaje": 6.7
+  },
+  {
+   "nombre": "Oros en retos de carrera",
+   "nombre_en_juego": "RACE CHALLENGE GOLD MEDALS",
+   "hecho": 0,
+   "total": 10,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Oros en campos de tiro",
+   "nombre_en_juego": "SHOOTING RANGE GOLD MEDALS",
+   "hecho": 0,
+   "total": 42,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Videojuegos jugados",
+   "nombre_en_juego": "VIDEO GAMES PLAYED",
+   "hecho": 2,
+   "total": 4,
+   "porcentaje": 50.0
+  },
+  {
+   "nombre": "Rivales de billar",
+   "nombre_en_juego": "POOL OPPONENTS DEFEATED",
+   "hecho": 0,
+   "total": 5,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Minigolf",
+   "nombre_en_juego": "MINI GOLF LOCATIONS PLAYED",
+   "hecho": 0,
+   "total": 2,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Canastas",
+   "nombre_en_juego": "BASKETBALL HOOPS",
+   "hecho": 1,
+   "total": 90,
+   "porcentaje": 1.1
+  },
+  {
+   "nombre": "Contrarrelojes de dron",
+   "nombre_en_juego": "DRONE TIME TRIALS COMPLETED",
+   "hecho": 0,
+   "total": 42,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Acrobacias",
+   "nombre_en_juego": "STUNTS COMPLETED",
+   "hecho": 10,
+   "total": 300,
+   "porcentaje": 3.3
+  },
+  {
+   "nombre": "Desafíos",
+   "nombre_en_juego": "CHALLENGES COMPLETED",
+   "hecho": 16,
+   "total": 70,
+   "porcentaje": 22.9
+  },
+  {
+   "nombre": "Barajas de Bret",
+   "nombre_en_juego": "BRET'S TARGET DECKS",
+   "hecho": 0,
+   "total": 15,
+   "porcentaje": 0
+  },
+  {
+   "nombre": "Vehículos (modelos base)",
+   "nombre_en_juego": "BASE MODEL VEHICLES",
+   "hecho": 160,
+   "total": 200,
+   "porcentaje": 80.0
+  },
+  {
+   "nombre": "Armas",
+   "nombre_en_juego": "STANDARD ISSUE WEAPONS",
+   "hecho": 45,
+   "total": 50,
+   "porcentaje": 90.0
+  },
+  {
+   "nombre": "Animales",
+   "nombre_en_juego": "ANIMALS",
+   "hecho": 15,
+   "total": 100,
+   "porcentaje": 15.0
+  }
+ ],
+ "misiones_hechas": [
+  {
+   "capitulo": 1,
+   "titulo": "Prologue"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Gone Fishing"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Just a Scratch"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Lab Fees"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Gear Up"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Unwanted Attention"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Pipework"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Hey Arnold!"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Island Dreams"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Feng Shui"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Coming Home"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Buck Me"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Down to Earth"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Clear Skies"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Building a Life"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Day Release"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Swamped"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Don Gone"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Recalibration"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Home Sweet Home"
+  },
+  {
+   "capitulo": 1,
+   "titulo": "Discharge Time"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "What's in the Bag?"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Just Moved In"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Girls' Trip"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Slam Dunk"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Breakfast Run"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Coffee Break"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Thrillbillies"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Afternoon Delight"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Welcome to Vice City"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Dealer's Choice"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Dubious Provenance"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Mami Knows Best"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Boobie Time"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Tyrone"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Meet the Heders"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Here, Kitty Kitty"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Car Service"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "First Impressions"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Top Billing"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Credit Check"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Caught Slipping"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Ride or Die"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Sinfrontera National Bank"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Security Expert"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Company Property"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Safe Word"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Cooties"
+  },
+  {
+   "capitulo": 0,
+   "titulo": "Donnie's Drop"
+  },
+  {
+   "capitulo": 0,
+   "titulo": "Moses"
+  }
+ ],
+ "misiones_no_detectadas_como_hechas": [
+  {
+   "capitulo": 1,
+   "titulo": "Tourist Trap"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Overnight Charges"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Ambulance Chaser"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Play Nurse"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Behind on Payments"
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Checking Out"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Crosstown Traffic"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "The Missing Link"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Hidden Charges"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Bricked Up"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "The Cartel Heist"
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Ocean Beach"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Another Life"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Heavy Lifting"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Company Cars"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Party Hard"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Photo/Shoot"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Making Gainz"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Blood Sweat and Gear"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Watch It"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Too Much Baggage"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Adventures in Babysitting"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Child's Play"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Amateur Hour"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Cash Injections"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Fresh Evidence"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Dirty Work"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Power Play"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Close Surveillance"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Delivery Method"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Team Building"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Fully Catered"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Headliners"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "VCIA Takedown"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Sunset"
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Starting From Zero"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Bird in the Hand"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Taking Liberties"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "VC Baby"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Doggie Bag"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Operation Savage Glory"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Honest Abe"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Protective Custody"
+  },
+  {
+   "capitulo": 5,
+   "titulo": "The End of the Road"
+  }
+ ],
+ "secundarias": [
+  {
+   "titulo": "Brother to Brother",
+   "capitulo": 4,
+   "estado": "done"
+  },
+  {
+   "titulo": "Pick Up Groceries",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Bumper to Bumper",
+   "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "The Impaler",
+   "capitulo": 4,
+   "estado": "done"
+  },
+  {
+   "titulo": "Aerial Application",
+   "capitulo": 3,
+   "estado": "offered"
+  },
+  {
+   "titulo": "Join a Street Race",
+   "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "Get the Chop",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Hometown Heroes",
+   "capitulo": 4,
+   "estado": "done"
+  },
+  {
+   "titulo": "Keepsake",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Find the Lost Drugs",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Treasure Hunter - Rivals",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Mall Rats",
+   "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "Maritime Disputes",
+   "capitulo": 5,
+   "estado": "done"
+  },
+  {
+   "titulo": "Explore Capri Together",
+   "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "Veteran Hunted",
+   "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "Recover Stashed Cocaine",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Go Home and Sleep",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Sisters of the Sea",
+   "capitulo": 5,
+   "estado": "done"
+  },
+  {
+   "titulo": "If the Clothes Fit",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Flowers For a Lady",
+   "capitulo": 1,
+   "estado": "done"
+  },
+  {
+   "titulo": "Save for the Future",
+   "capitulo": 3,
+   "estado": "done"
+  }
+ ],
+ "bandas": [
+  {
+   "lugar": "Fishing Shacks",
+   "banda": "kingfishers",
+   "estado": "pista en el mapa"
+  },
+  {
+   "lugar": "Sunrise RV Park",
+   "banda": "kingfishers",
+   "estado": "descubierta"
+  },
+  {
+   "lugar": "Manatee Motel",
+   "banda": "kingfishers",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Kingpin Bowling",
+   "banda": "koltandassociates",
+   "estado": "completada"
+  },
+  {
+   "lugar": "June Warehouse",
+   "banda": "koltandassociates",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "La Cascara Motel",
+   "banda": "koltandassociates",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Brooks Boatworks",
+   "banda": "koltandassociates",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Stash House",
+   "banda": "koltandassociates",
+   "estado": "completada"
+  },
+  {
+   "lugar": "M7 Compound",
+   "banda": "m7",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Weed Grow",
+   "banda": "m7",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Palmer Fishing Warehouse",
+   "banda": "lapolillanegra",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Watson Bay Safehouse",
+   "banda": "lapolillanegra",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Farm Fix Meth Lab",
+   "banda": "finalchapter",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Biker Hideout",
+   "banda": "finalchapter",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Hog Stars Garage",
+   "banda": "finalchapter",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Irons Building Supply",
+   "banda": "finalchapter",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Sound4Sound Studio",
+   "banda": "san4san",
+   "estado": "completada"
+  },
+  {
+   "lugar": "La Perle Trap House",
+   "banda": "san4san",
+   "estado": "registered by the game, not discovered"
+  },
+  {
+   "lugar": "Illegal Sneaker Trade",
+   "banda": "san4san",
+   "estado": "registered by the game, not discovered"
+  },
+  {
+   "lugar": "JanJak's Garage",
+   "banda": "san4san",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Parlor Apartments",
+   "banda": "san4san",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Southside Trap House",
+   "banda": "ptty",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Kamar Devon Community Center",
+   "banda": "ptty",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Saber Shipping Yard",
+   "banda": "guardiabrothers",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Casa Guardia",
+   "banda": "guardiabrothers",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Saber Shipping Facility",
+   "banda": "guardiabrothers",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Exotic Animals Front",
+   "banda": "criminal",
+   "estado": "partly looted, valuables left"
+  },
+  {
+   "lugar": "Mill Station Radar Base",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Industrial Weed Grow",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Slator Towing Inc",
+   "banda": "criminal",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Leonida Carrier Warehouse",
+   "banda": "criminal",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Cigar Import Front",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Chatfield Storage & Logistics",
+   "banda": "criminal",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Ocean Beach Lab",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Vespucci Mansion",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Gas Station Meth Front",
+   "banda": "criminal",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Walker Farm",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Backroom Weed Front",
+   "banda": "criminal",
+   "estado": "completada"
+  },
+  {
+   "lugar": "Carter Mining Boathouse",
+   "banda": "criminal",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Kingfishers Stilt House",
+   "banda": "kingfishers",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Unnamed location",
+   "banda": null,
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Illegal Goods Store",
+   "banda": "ptty",
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Bank (Druthers)",
+   "banda": null,
+   "estado": "sin encontrar"
+  },
+  {
+   "lugar": "Bank (Fleeca VCIA)",
+   "banda": null,
+   "estado": "sin encontrar"
+  }
+ ],
+ "desafios": [
+  {
+   "categoria": "Combat",
+   "hechos": 3,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Speed Kills",
+     "descripcion": "Kill 3 enemies in under 30 seconds.",
+     "hecho": true
+    },
+    {
+     "titulo": "Combat challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 3",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Combat challenge 4",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Combat challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Combat challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Criminal",
+   "hechos": 2,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Mugging",
+     "descripcion": "Rob 5 pedestrians.",
+     "hecho": true
+    },
+    {
+     "titulo": "Criminal challenge 2",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Criminal challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 4",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Criminal challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Exploration",
+   "hechos": 1,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "WAiNK Locations",
+     "descripcion": "Scan any 4 landmarks, curiosities, or sculptures with WAiNK.",
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 4",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Exploration challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Exploration challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Fitness",
+   "hechos": 2,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Gym Member",
+     "descripcion": "Become a member at any gym.",
+     "hecho": true
+    },
+    {
+     "titulo": "Fitness challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 4",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 7",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Fitness challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Fitness challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Shopping",
+   "hechos": 5,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Vehicle Modder",
+     "descripcion": "Make 5 modifications to your vehicle using a mod shop.",
+     "hecho": true
+    },
+    {
+     "titulo": "Shopping challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Shopping challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Shopping challenge 4",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Shopping challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Shopping challenge 6",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Shopping challenge 7",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Shopping challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Shopping challenge 9",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Shopping challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Sports",
+   "hechos": 0,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Basketball Rookie",
+     "descripcion": "Score a basketball shot at 3 different hoops in a day.",
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 4",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Sports challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Survival",
+   "hechos": 1,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Alligator Kills",
+     "descripcion": "Kill 3 wild alligators.",
+     "hecho": true
+    },
+    {
+     "titulo": "Survival challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 4",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Survival challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  },
+  {
+   "categoria": "Vehicle",
+   "hechos": 2,
+   "total": 10,
+   "retos": [
+    {
+     "titulo": "Vehicle Discovery",
+     "descripcion": "Examine or discover 6 different vehicles.",
+     "hecho": true
+    },
+    {
+     "titulo": "Vehicle challenge 2",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 3",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 4",
+     "descripcion": null,
+     "hecho": true
+    },
+    {
+     "titulo": "Vehicle challenge 5",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 6",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 7",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 8",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 9",
+     "descripcion": null,
+     "hecho": false
+    },
+    {
+     "titulo": "Vehicle challenge 10",
+     "descripcion": null,
+     "hecho": false
+    }
+   ]
+  }
+ ],
+ "zonas_visitadas": [
+  "Abismo Key",
+  "Ambrosia",
+  "Belville",
+  "Bobcat Key",
+  "Buckskin Swamp",
+  "Capri",
+  "Corsair Key",
+  "Draper Island",
+  "East Lummox County",
+  "Emerald Springs",
+  "Frogswater",
+  "Gellhorn",
+  "Grassrivers",
+  "Grayson",
+  "Hamlet",
+  "Kalaga",
+  "Key Lento",
+  "Manifest Canyon",
+  "Maroon Key",
+  "Mile Zero Air Station",
+  "Millport",
+  "Moreau",
+  "North Kelly County",
+  "North Leonard County",
+  "North Mariana County",
+  "Permit Keys",
+  "Port Gellhorn",
+  "Richard Barebone National Park",
+  "Shoeless Keys",
+  "South Kelly County",
+  "South Leonard County",
+  "South Vice-Dale County",
+  "Southwest Lummox County",
+  "Southwind",
+  "VCIA",
+  "Vice Beach",
+  "Vice City",
+  "Waning Sands",
+  "Watson Bay",
+  "West Vice-Dale County",
+  "Wild Hog Point"
+ ]
+}
