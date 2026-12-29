@@ -1,5 +1,5 @@
 {
- "guardado_utc": "2026-12-29 19:26",
+ "guardado_utc": "2026-12-29 19:56",
  "guardado_en": "(Autoguardado) Cooties",
  "historia_porcentaje": 61.38,
  "total_100_porcentaje": 54.16,
@@ -14,7 +14,7 @@
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 101,
+   "hecho": 103,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -63,7 +63,7 @@
   {
    "nombre": "Joyas vendidas ($)",
    "nombre_en_juego": "JEWELRY FENCED",
-   "hecho": 208150,
+   "hecho": 209620,
    "total": 100000,
    "porcentaje": 100.0
   },
@@ -637,6 +637,11 @@
    "estado": "done"
   },
   {
+   "titulo": "AudaCity Stunts: Downtown",
+   "capitulo": 5,
+   "estado": "done"
+  },
+  {
    "titulo": "Pick Up Groceries",
    "capitulo": 1,
    "estado": "done"
@@ -710,6 +715,11 @@
    "titulo": "Recover Stashed Cocaine",
    "capitulo": 1,
    "estado": "done"
+  },
+  {
+   "titulo": "AudaCity Stunts: VCIA",
+   "capitulo": 5,
+   "estado": "offered"
   },
   {
    "titulo": "Go Home and Sleep",
