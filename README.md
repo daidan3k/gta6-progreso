@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-29 19:56 UTC, en «(Autoguardado) Cooties»
+- **Último guardado:** 2026-12-29 20:25 UTC, en «(Autoguardado) Cooties»
 - **Historia:** 61.38 %
-- **Total para el 100 %:** 54.16 %
+- **Total para el 100 %:** 54.43 %
 - **Misiones de historia hechas:** 50
 
 ## Si eres una IA
@@ -24,9 +24,9 @@
 | Payday Loans completados | 3 | 7 | 42.9 |
 | Smash 'n' Grabs | 31 | 34 | 91.2 |
 | Atracos a tiendas (Stick Ups) | 35 | 50 | 70.0 |
-| Droga vendida ($) | 74.400 | 100.000 | 74.4 |
-| Joyas vendidas ($) | 209.620 | 100.000 | 100.0 |
-| Billetes marcados vendidos ($) | 228.810 | 250.000 | 91.5 |
+| Droga vendida ($) | 85.780 | 100.000 | 85.8 |
+| Joyas vendidas ($) | 209.920 | 100.000 | 100.0 |
+| Billetes marcados vendidos ($) | 234.810 | 250.000 | 93.9 |
 | Cámaras acorazadas | 1 | 8 | 12.5 |
 | Vehículos vendidos ($) | 152.250 | 200.000 | 76.1 |
 | Colecciones de Kenton | 6 | 5 | 100.0 |
