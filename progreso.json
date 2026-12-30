@@ -1,15 +1,15 @@
 {
- "guardado_utc": "2026-12-30 12:23",
- "guardado_en": "(Autoguardado) El eslabón perdido",
- "historia_porcentaje": 62.37,
- "total_100_porcentaje": 55.12,
+ "guardado_utc": "2026-12-30 12:56",
+ "guardado_en": "(Autoguardado) La vivienda en Leónida Sur",
+ "historia_porcentaje": 63.36,
+ "total_100_porcentaje": 55.66,
  "lista_100": [
   {
    "nombre": "Historia",
    "nombre_en_juego": "STORY COMPLETION",
    "hecho": null,
    "total": null,
-   "porcentaje": 62.4
+   "porcentaje": 63.4
   },
   {
    "nombre": "Tareas opcionales",
@@ -231,16 +231,16 @@
   {
    "nombre": "Vehículos (modelos base)",
    "nombre_en_juego": "BASE MODEL VEHICLES",
-   "hecho": 161,
+   "hecho": 162,
    "total": 200,
-   "porcentaje": 80.5
+   "porcentaje": 81.0
   },
   {
    "nombre": "Armas",
    "nombre_en_juego": "STANDARD ISSUE WEAPONS",
-   "hecho": 46,
+   "hecho": 48,
    "total": 50,
-   "porcentaje": 92.0
+   "porcentaje": 96.0
   },
   {
    "nombre": "Animales",

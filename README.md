@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 12:23 UTC, en «(Autoguardado) El eslabón perdido»
-- **Historia:** 62.37 %
-- **Total para el 100 %:** 55.12 %
+- **Último guardado:** 2026-12-30 12:56 UTC, en «(Autoguardado) La vivienda en Leónida Sur»
+- **Historia:** 63.36 %
+- **Total para el 100 %:** 55.66 %
 - **Misiones de historia hechas:** 51
 
 ## Si eres una IA
@@ -49,8 +49,8 @@
 | Acrobacias | 12 | 300 | 4.0 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
-| Vehículos (modelos base) | 161 | 200 | 80.5 |
-| Armas | 46 | 50 | 92.0 |
+| Vehículos (modelos base) | 162 | 200 | 81.0 |
+| Armas | 48 | 50 | 96.0 |
 | Animales | 15 | 100 | 15.0 |
 
 ## Misiones de historia hechas
