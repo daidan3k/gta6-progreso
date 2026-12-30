@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 13:34 UTC, en «(Autoguardado) Costes explosivos»
+- **Último guardado:** 2026-12-30 18:45 UTC, en «(Autoguardado) Costes explosivos»
 - **Historia:** 64.35 %
 - **Total para el 100 %:** 56.16 %
 - **Misiones de historia hechas:** 52
