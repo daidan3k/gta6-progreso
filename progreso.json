@@ -1,8 +1,8 @@
 {
- "guardado_utc": "2026-12-30 11:55",
+ "guardado_utc": "2026-12-30 12:23",
  "guardado_en": "(Autoguardado) El eslabón perdido",
  "historia_porcentaje": 62.37,
- "total_100_porcentaje": 55.04,
+ "total_100_porcentaje": 55.12,
  "lista_100": [
   {
    "nombre": "Historia",
@@ -21,9 +21,9 @@
   {
    "nombre": "Operaciones de bandas",
    "nombre_en_juego": "GANG OPERATIONS CLEARED",
-   "hecho": 20,
+   "hecho": 21,
    "total": 39,
-   "porcentaje": 51.3
+   "porcentaje": 53.8
   },
   {
    "nombre": "Bancos completados",
@@ -210,9 +210,9 @@
   {
    "nombre": "Acrobacias",
    "nombre_en_juego": "STUNTS COMPLETED",
-   "hecho": 11,
+   "hecho": 12,
    "total": 300,
-   "porcentaje": 3.7
+   "porcentaje": 4.0
   },
   {
    "nombre": "Desafíos",
@@ -756,12 +756,12 @@
   {
    "lugar": "Fishing Shacks",
    "banda": "kingfishers",
-   "estado": "pista en el mapa"
+   "estado": "completada"
   },
   {
    "lugar": "Sunrise RV Park",
    "banda": "kingfishers",
-   "estado": "descubierta"
+   "estado": "partly looted, valuables left"
   },
   {
    "lugar": "Manatee Motel",

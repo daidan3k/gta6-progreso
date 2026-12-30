@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 11:55 UTC, en «(Autoguardado) El eslabón perdido»
+- **Último guardado:** 2026-12-30 12:23 UTC, en «(Autoguardado) El eslabón perdido»
 - **Historia:** 62.37 %
-- **Total para el 100 %:** 55.04 %
+- **Total para el 100 %:** 55.12 %
 - **Misiones de historia hechas:** 51
 
 ## Si eres una IA
@@ -19,7 +19,7 @@
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
 | Tareas opcionales | 103 | 100 | 100.0 |
-| Operaciones de bandas | 20 | 39 | 51.3 |
+| Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
 | Smash 'n' Grabs | 31 | 34 | 91.2 |
@@ -46,7 +46,7 @@
 | Minigolf | 0 | 2 | 0 |
 | Canastas | 1 | 90 | 1.1 |
 | Contrarrelojes de dron | 0 | 42 | 0 |
-| Acrobacias | 11 | 300 | 3.7 |
+| Acrobacias | 12 | 300 | 4.0 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
 | Vehículos (modelos base) | 161 | 200 | 80.5 |
@@ -62,9 +62,7 @@
 
 ## Operaciones de bandas
 
-- **Completada (20):** Manatee Motel, Kingpin Bowling, La Cascara Motel, Brooks Boatworks, Stash House, Palmer Fishing Warehouse, Biker Hideout, Hog Stars Garage, Irons Building Supply, Sound4Sound Studio, JanJak's Garage, Kamar Devon Community Center, Saber Shipping Yard, Casa Guardia, Saber Shipping Facility, Slator Towing Inc, Leonida Carrier Warehouse, Chatfield Storage & Logistics, Gas Station Meth Front, Backroom Weed Front
-- **Descubierta (1):** Sunrise RV Park
-- **Pista en el mapa (1):** Fishing Shacks
+- **Completada (21):** Fishing Shacks, Manatee Motel, Kingpin Bowling, La Cascara Motel, Brooks Boatworks, Stash House, Palmer Fishing Warehouse, Biker Hideout, Hog Stars Garage, Irons Building Supply, Sound4Sound Studio, JanJak's Garage, Kamar Devon Community Center, Saber Shipping Yard, Casa Guardia, Saber Shipping Facility, Slator Towing Inc, Leonida Carrier Warehouse, Chatfield Storage & Logistics, Gas Station Meth Front, Backroom Weed Front
 - **Sin encontrar:** 19
 
 ## Desafíos
