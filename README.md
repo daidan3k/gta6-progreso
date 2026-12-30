@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-29 20:25 UTC, en «(Autoguardado) Cooties»
+- **Último guardado:** 2026-12-29 20:28 UTC, en «(Autoguardado) Cooties»
 - **Historia:** 61.38 %
-- **Total para el 100 %:** 54.43 %
+- **Total para el 100 %:** 54.45 %
 - **Misiones de historia hechas:** 50
 
 ## Si eres una IA
@@ -50,7 +50,7 @@
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
 | Vehículos (modelos base) | 160 | 200 | 80.0 |
-| Armas | 45 | 50 | 90.0 |
+| Armas | 46 | 50 | 92.0 |
 | Animales | 15 | 100 | 15.0 |
 
 ## Misiones de historia hechas
