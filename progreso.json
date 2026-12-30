@@ -1,15 +1,15 @@
 {
- "guardado_utc": "2026-12-30 11:09",
- "guardado_en": "(Autoguardado) Cooties",
- "historia_porcentaje": 61.38,
- "total_100_porcentaje": 54.45,
+ "guardado_utc": "2026-12-30 11:55",
+ "guardado_en": "(Autoguardado) El eslabón perdido",
+ "historia_porcentaje": 62.37,
+ "total_100_porcentaje": 55.04,
  "lista_100": [
   {
    "nombre": "Historia",
    "nombre_en_juego": "STORY COMPLETION",
    "hecho": null,
    "total": null,
-   "porcentaje": 61.4
+   "porcentaje": 62.4
   },
   {
    "nombre": "Tareas opcionales",
@@ -21,9 +21,9 @@
   {
    "nombre": "Operaciones de bandas",
    "nombre_en_juego": "GANG OPERATIONS CLEARED",
-   "hecho": 19,
+   "hecho": 20,
    "total": 39,
-   "porcentaje": 48.7
+   "porcentaje": 51.3
   },
   {
    "nombre": "Bancos completados",
@@ -147,9 +147,9 @@
   {
    "nombre": "Estilos descubiertos",
    "nombre_en_juego": "DISCOVERED STYLES",
-   "hecho": 9,
+   "hecho": 10,
    "total": 70,
-   "porcentaje": 12.9
+   "porcentaje": 14.3
   },
   {
    "nombre": "Carreras ganadas",
@@ -231,9 +231,9 @@
   {
    "nombre": "Vehículos (modelos base)",
    "nombre_en_juego": "BASE MODEL VEHICLES",
-   "hecho": 160,
+   "hecho": 161,
    "total": 200,
-   "porcentaje": 80.0
+   "porcentaje": 80.5
   },
   {
    "nombre": "Armas",
@@ -441,6 +441,10 @@
   },
   {
    "capitulo": 3,
+   "titulo": "The Missing Link"
+  },
+  {
+   "capitulo": 3,
    "titulo": "Cooties"
   },
   {
@@ -480,10 +484,6 @@
   {
    "capitulo": 3,
    "titulo": "Crosstown Traffic"
-  },
-  {
-   "capitulo": 3,
-   "titulo": "The Missing Link"
   },
   {
    "capitulo": 3,
@@ -667,6 +667,11 @@
    "estado": "done"
   },
   {
+   "titulo": "The Last Mile: Passing the Torch",
+   "capitulo": 4,
+   "estado": "offered"
+  },
+  {
    "titulo": "Get the Chop",
    "capitulo": 1,
    "estado": "done"
@@ -801,7 +806,7 @@
   {
    "lugar": "Palmer Fishing Warehouse",
    "banda": "lapolillanegra",
-   "estado": "sin encontrar"
+   "estado": "completada"
   },
   {
    "lugar": "Watson Bay Safehouse",
