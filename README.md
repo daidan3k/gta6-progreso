@@ -2,10 +2,10 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 12:56 UTC, en «(Autoguardado) La vivienda en Leónida Sur»
-- **Historia:** 63.36 %
-- **Total para el 100 %:** 55.66 %
-- **Misiones de historia hechas:** 51
+- **Último guardado:** 2026-12-30 13:26 UTC, en «(Autoguardado) Costes explosivos»
+- **Historia:** 64.35 %
+- **Total para el 100 %:** 56.16 %
+- **Misiones de historia hechas:** 52
 
 ## Si eres una IA
 
@@ -58,7 +58,7 @@
 - **Capítulo 0:** Donnie's Drop, Moses
 - **Capítulo 1:** Prologue, Gone Fishing, Just a Scratch, Lab Fees, Gear Up, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Down to Earth, Clear Skies, Building a Life, Day Release, Swamped, Don Gone, Recalibration, Home Sweet Home, Discharge Time
 - **Capítulo 2:** What's in the Bag?, Just Moved In, Girls' Trip, Slam Dunk, Breakfast Run, Coffee Break, Thrillbillies, Afternoon Delight, Welcome to Vice City
-- **Capítulo 3:** Dealer's Choice, Dubious Provenance, Mami Knows Best, Boobie Time, Tyrone, Meet the Heders, Here, Kitty Kitty, Car Service, First Impressions, Top Billing, Credit Check, Caught Slipping, Ride or Die, Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link, Cooties
+- **Capítulo 3:** Dealer's Choice, Dubious Provenance, Mami Knows Best, Boobie Time, Tyrone, Meet the Heders, Here, Kitty Kitty, Car Service, First Impressions, Top Billing, Credit Check, Caught Slipping, Ride or Die, Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link, Cooties, Hidden Charges
 
 ## Operaciones de bandas
 

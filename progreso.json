@@ -1,15 +1,15 @@
 {
- "guardado_utc": "2026-12-30 12:56",
- "guardado_en": "(Autoguardado) La vivienda en Leónida Sur",
- "historia_porcentaje": 63.36,
- "total_100_porcentaje": 55.66,
+ "guardado_utc": "2026-12-30 13:26",
+ "guardado_en": "(Autoguardado) Costes explosivos",
+ "historia_porcentaje": 64.35,
+ "total_100_porcentaje": 56.16,
  "lista_100": [
   {
    "nombre": "Historia",
    "nombre_en_juego": "STORY COMPLETION",
    "hecho": null,
    "total": null,
-   "porcentaje": 63.4
+   "porcentaje": 64.3
   },
   {
    "nombre": "Tareas opcionales",
@@ -448,6 +448,10 @@
    "titulo": "Cooties"
   },
   {
+   "capitulo": 3,
+   "titulo": "Hidden Charges"
+  },
+  {
    "capitulo": 0,
    "titulo": "Donnie's Drop"
   },
@@ -484,10 +488,6 @@
   {
    "capitulo": 3,
    "titulo": "Crosstown Traffic"
-  },
-  {
-   "capitulo": 3,
-   "titulo": "Hidden Charges"
   },
   {
    "capitulo": 3,
