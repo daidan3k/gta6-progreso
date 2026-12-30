@@ -1,20 +1,20 @@
 {
- "guardado_utc": "2026-12-30 18:45",
- "guardado_en": "(Autoguardado) Costes explosivos",
- "historia_porcentaje": 64.35,
- "total_100_porcentaje": 56.16,
+ "guardado_utc": "2026-12-30 19:26",
+ "guardado_en": "(Autoguardado) Fardo a fardo",
+ "historia_porcentaje": 65.34,
+ "total_100_porcentaje": 56.65,
  "lista_100": [
   {
    "nombre": "Historia",
    "nombre_en_juego": "STORY COMPLETION",
    "hecho": null,
    "total": null,
-   "porcentaje": 64.3
+   "porcentaje": 65.3
   },
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 103,
+   "hecho": 104,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -452,6 +452,10 @@
    "titulo": "Hidden Charges"
   },
   {
+   "capitulo": 3,
+   "titulo": "Bricked Up"
+  },
+  {
    "capitulo": 0,
    "titulo": "Donnie's Drop"
   },
@@ -488,10 +492,6 @@
   {
    "capitulo": 3,
    "titulo": "Crosstown Traffic"
-  },
-  {
-   "capitulo": 3,
-   "titulo": "Bricked Up"
   },
   {
    "capitulo": 3,
@@ -682,6 +682,11 @@
    "estado": "done"
   },
   {
+   "titulo": "Catching a Whale",
+   "capitulo": 5,
+   "estado": "offered"
+  },
+  {
    "titulo": "Keepsake",
    "capitulo": 1,
    "estado": "done"
@@ -724,7 +729,7 @@
   {
    "titulo": "AudaCity Stunts: VCIA",
    "capitulo": 5,
-   "estado": "offered"
+   "estado": "done"
   },
   {
    "titulo": "Go Home and Sleep",
@@ -856,7 +861,7 @@
   {
    "lugar": "Parlor Apartments",
    "banda": "san4san",
-   "estado": "sin encontrar"
+   "estado": "registered by the game, not discovered"
   },
   {
    "lugar": "Southside Trap House",
