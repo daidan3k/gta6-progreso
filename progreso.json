@@ -1,8 +1,8 @@
 {
- "guardado_utc": "2026-12-30 19:50",
+ "guardado_utc": "2026-12-30 20:18",
  "guardado_en": "(Autoguardado) Fardo a fardo",
  "historia_porcentaje": 65.34,
- "total_100_porcentaje": 56.65,
+ "total_100_porcentaje": 56.68,
  "lista_100": [
   {
    "nombre": "Historia",
@@ -14,7 +14,7 @@
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 105,
+   "hecho": 106,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -105,9 +105,9 @@
   {
    "nombre": "Lugares WAiNK escaneados",
    "nombre_en_juego": "WAiNK LOCATIONS SCANNED",
-   "hecho": 0,
+   "hecho": 1,
    "total": 100,
-   "porcentaje": 0
+   "porcentaje": 1.0
   },
   {
    "nombre": "Descubrimientos submarinos",
@@ -210,9 +210,9 @@
   {
    "nombre": "Acrobacias",
    "nombre_en_juego": "STUNTS COMPLETED",
-   "hecho": 12,
+   "hecho": 14,
    "total": 300,
-   "porcentaje": 4.0
+   "porcentaje": 4.7
   },
   {
    "nombre": "Desafíos",
@@ -231,9 +231,9 @@
   {
    "nombre": "Vehículos (modelos base)",
    "nombre_en_juego": "BASE MODEL VEHICLES",
-   "hecho": 162,
+   "hecho": 163,
    "total": 200,
-   "porcentaje": 81.0
+   "porcentaje": 81.5
   },
   {
    "nombre": "Armas",
@@ -667,11 +667,6 @@
    "estado": "done"
   },
   {
-   "titulo": "The Last Mile: Passing the Torch",
-   "capitulo": 4,
-   "estado": "offered"
-  },
-  {
    "titulo": "Get the Chop",
    "capitulo": 1,
    "estado": "done"
@@ -684,7 +679,7 @@
   {
    "titulo": "Catching a Whale",
    "capitulo": 5,
-   "estado": "offered"
+   "estado": "done"
   },
   {
    "titulo": "Keepsake",

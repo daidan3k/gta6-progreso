@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 19:50 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2026-12-30 20:18 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
-- **Total para el 100 %:** 56.65 %
+- **Total para el 100 %:** 56.68 %
 - **Misiones de historia hechas:** 53
 
 ## Si eres una IA
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 105 | 100 | 100.0 |
+| Tareas opcionales | 106 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -31,7 +31,7 @@
 | Vehículos vendidos ($) | 152.250 | 200.000 | 76.1 |
 | Colecciones de Kenton | 6 | 5 | 100.0 |
 | Colecciones de cartas | ? | 15 | 0 |
-| Lugares WAiNK escaneados | 0 | 100 | 0 |
+| Lugares WAiNK escaneados | 1 | 100 | 1.0 |
 | Descubrimientos submarinos | 6 | 33 | 18.2 |
 | Revistas, libros y cómics | 12 | 30 | 40.0 |
 | Puntos de meditación | 1 | 15 | 6.7 |
@@ -46,10 +46,10 @@
 | Minigolf | 0 | 2 | 0 |
 | Canastas | 1 | 90 | 1.1 |
 | Contrarrelojes de dron | 0 | 42 | 0 |
-| Acrobacias | 12 | 300 | 4.0 |
+| Acrobacias | 14 | 300 | 4.7 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
-| Vehículos (modelos base) | 162 | 200 | 81.0 |
+| Vehículos (modelos base) | 163 | 200 | 81.5 |
 | Armas | 48 | 50 | 96.0 |
 | Animales | 15 | 100 | 15.0 |
 
