@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 19:26 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2026-12-30 19:50 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
 - **Total para el 100 %:** 56.65 %
 - **Misiones de historia hechas:** 53
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 104 | 100 | 100.0 |
+| Tareas opcionales | 105 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -63,7 +63,7 @@
 ## Operaciones de bandas
 
 - **Completada (21):** Fishing Shacks, Manatee Motel, Kingpin Bowling, La Cascara Motel, Brooks Boatworks, Stash House, Palmer Fishing Warehouse, Biker Hideout, Hog Stars Garage, Irons Building Supply, Sound4Sound Studio, JanJak's Garage, Kamar Devon Community Center, Saber Shipping Yard, Casa Guardia, Saber Shipping Facility, Slator Towing Inc, Leonida Carrier Warehouse, Chatfield Storage & Logistics, Gas Station Meth Front, Backroom Weed Front
-- **Sin encontrar:** 18
+- **Sin encontrar:** 17
 
 ## Desafíos
 

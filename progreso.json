@@ -1,5 +1,5 @@
 {
- "guardado_utc": "2026-12-30 19:26",
+ "guardado_utc": "2026-12-30 19:50",
  "guardado_en": "(Autoguardado) Fardo a fardo",
  "historia_porcentaje": 65.34,
  "total_100_porcentaje": 56.65,
@@ -14,7 +14,7 @@
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 104,
+   "hecho": 105,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -727,6 +727,11 @@
    "estado": "done"
   },
   {
+   "titulo": "PEACH!",
+   "capitulo": 4,
+   "estado": "done"
+  },
+  {
    "titulo": "AudaCity Stunts: VCIA",
    "capitulo": 5,
    "estado": "done"
@@ -821,7 +826,7 @@
   {
    "lugar": "Farm Fix Meth Lab",
    "banda": "finalchapter",
-   "estado": "sin encontrar"
+   "estado": "registered by the game, not discovered"
   },
   {
    "lugar": "Biker Hideout",
