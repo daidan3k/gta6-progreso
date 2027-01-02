@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 20:28 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2027-01-02 11:23 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
 - **Total para el 100 %:** 56.68 %
 - **Misiones de historia hechas:** 53
