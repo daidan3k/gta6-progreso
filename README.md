@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2027-01-02 16:26 UTC, en «(Autoguardado) El golpe del cártel»
-- **Historia:** 66.33 %
-- **Total para el 100 %:** 57.5 %
+- **Último guardado:** 2027-01-02 18:11 UTC, en «(Autoguardado) Ocean Beach»
+- **Historia:** 68.31 %
+- **Total para el 100 %:** 58.49 %
 - **Misiones de historia hechas:** 54
 
 ## Si eres una IA
