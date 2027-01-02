@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2027-01-02 13:23 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2027-01-02 13:55 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
 - **Total para el 100 %:** 56.96 %
 - **Misiones de historia hechas:** 53
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 111 | 100 | 100.0 |
+| Tareas opcionales | 112 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
