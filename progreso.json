@@ -1,8 +1,8 @@
 {
- "guardado_utc": "2027-01-02 13:55",
+ "guardado_utc": "2027-01-02 14:26",
  "guardado_en": "(Autoguardado) Fardo a fardo",
  "historia_porcentaje": 65.34,
- "total_100_porcentaje": 56.96,
+ "total_100_porcentaje": 57.0,
  "lista_100": [
   {
    "nombre": "Historia",
@@ -238,9 +238,9 @@
   {
    "nombre": "Armas",
    "nombre_en_juego": "STANDARD ISSUE WEAPONS",
-   "hecho": 48,
+   "hecho": 50,
    "total": 50,
-   "porcentaje": 96.0
+   "porcentaje": 100.0
   },
   {
    "nombre": "Animales",

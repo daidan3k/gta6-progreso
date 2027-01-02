@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2027-01-02 13:55 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2027-01-02 14:26 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
-- **Total para el 100 %:** 56.96 %
+- **Total para el 100 %:** 57.0 %
 - **Misiones de historia hechas:** 53
 
 ## Si eres una IA
@@ -50,7 +50,7 @@
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
 | Vehículos (modelos base) | 167 | 200 | 83.5 |
-| Armas | 48 | 50 | 96.0 |
+| Armas | 50 | 50 | 100.0 |
 | Animales | 15 | 100 | 15.0 |
 
 ## Misiones de historia hechas
