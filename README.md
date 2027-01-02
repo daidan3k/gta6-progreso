@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2027-01-02 11:52 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2027-01-02 12:26 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
-- **Total para el 100 %:** 56.7 %
+- **Total para el 100 %:** 56.96 %
 - **Misiones de historia hechas:** 53
 
 ## Si eres una IA
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 108 | 100 | 100.0 |
+| Tareas opcionales | 110 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -34,7 +34,7 @@
 | Lugares WAiNK escaneados | 1 | 100 | 1.0 |
 | Descubrimientos submarinos | 6 | 33 | 18.2 |
 | Revistas, libros y cómics | 12 | 30 | 40.0 |
-| Puntos de meditación | 1 | 15 | 6.7 |
+| Puntos de meditación | 5 | 15 | 33.3 |
 | Flamencos de cocaína / playlists (1) | ? | ? | 0 |
 | Flamencos de cocaína / playlists (2) | ? | ? | 0 |
 | Estilos descubiertos | 10 | 70 | 14.3 |
