@@ -2,9 +2,9 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2027-01-02 11:23 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2027-01-02 11:52 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
-- **Total para el 100 %:** 56.68 %
+- **Total para el 100 %:** 56.7 %
 - **Misiones de historia hechas:** 53
 
 ## Si eres una IA
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 107 | 100 | 100.0 |
+| Tareas opcionales | 108 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -49,7 +49,7 @@
 | Acrobacias | 14 | 300 | 4.7 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
-| Vehículos (modelos base) | 164 | 200 | 82.0 |
+| Vehículos (modelos base) | 167 | 200 | 83.5 |
 | Armas | 48 | 50 | 96.0 |
 | Animales | 15 | 100 | 15.0 |
 

@@ -1,8 +1,8 @@
 {
- "guardado_utc": "2027-01-02 11:23",
+ "guardado_utc": "2027-01-02 11:52",
  "guardado_en": "(Autoguardado) Fardo a fardo",
  "historia_porcentaje": 65.34,
- "total_100_porcentaje": 56.68,
+ "total_100_porcentaje": 56.7,
  "lista_100": [
   {
    "nombre": "Historia",
@@ -14,7 +14,7 @@
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 107,
+   "hecho": 108,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -231,9 +231,9 @@
   {
    "nombre": "Vehículos (modelos base)",
    "nombre_en_juego": "BASE MODEL VEHICLES",
-   "hecho": 164,
+   "hecho": 167,
    "total": 200,
-   "porcentaje": 82.0
+   "porcentaje": 83.5
   },
   {
    "nombre": "Armas",
@@ -660,6 +660,11 @@
    "titulo": "Aerial Application",
    "capitulo": 3,
    "estado": "offered"
+  },
+  {
+   "titulo": "The AudaCity",
+   "capitulo": 5,
+   "estado": "done"
   },
   {
    "titulo": "Join a Street Race",
