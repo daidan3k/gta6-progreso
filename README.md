@@ -2,7 +2,7 @@
 
 > Este archivo se actualiza solo a partir de la partida guardada. Los datos completos están en [progreso.json](progreso.json).
 
-- **Último guardado:** 2026-12-30 20:18 UTC, en «(Autoguardado) Fardo a fardo»
+- **Último guardado:** 2026-12-30 20:28 UTC, en «(Autoguardado) Fardo a fardo»
 - **Historia:** 65.34 %
 - **Total para el 100 %:** 56.68 %
 - **Misiones de historia hechas:** 53
@@ -18,7 +18,7 @@
 
 | Qué | Hecho | Total | % |
 |---|---:|---:|---:|
-| Tareas opcionales | 106 | 100 | 100.0 |
+| Tareas opcionales | 107 | 100 | 100.0 |
 | Operaciones de bandas | 21 | 39 | 53.8 |
 | Bancos completados | 4 | 22 | 18.2 |
 | Payday Loans completados | 3 | 7 | 42.9 |
@@ -49,7 +49,7 @@
 | Acrobacias | 14 | 300 | 4.7 |
 | Desafíos | 16 | 70 | 22.9 |
 | Barajas de Bret | 0 | 15 | 0 |
-| Vehículos (modelos base) | 163 | 200 | 81.5 |
+| Vehículos (modelos base) | 164 | 200 | 82.0 |
 | Armas | 48 | 50 | 96.0 |
 | Animales | 15 | 100 | 15.0 |
 
@@ -80,4 +80,4 @@
 
 ## Zonas visitadas
 
-Abismo Key, Ambrosia, Belville, Bobcat Key, Buckskin Swamp, Capri, Corsair Key, Draper Island, East Lummox County, Emerald Springs, Frogswater, Gellhorn, Grassrivers, Grayson, Hamlet, Kalaga, Key Lento, Manifest Canyon, Maroon Key, Mile Zero Air Station, Millport, Moreau, North Kelly County, North Leonard County, North Mariana County, Permit Keys, Port Gellhorn, Richard Barebone National Park, Shoeless Keys, South Kelly County, South Leonard County, South Vice-Dale County, Southwest Lummox County, Southwind, VCIA, Vice Beach, Vice City, Waning Sands, Watson Bay, West Vice-Dale County, Wild Hog Point
+Abismo Key, Ambrosia, Bel Point, Belville, Bobcat Key, Buckskin Swamp, Capri, Corsair Key, Draper Island, East Lummox County, Emerald Springs, Frogswater, Gellhorn, Grassrivers, Grayson, Hamlet, Kalaga, Key Lento, Manifest Canyon, Maroon Key, Mile Zero Air Station, Millport, Moreau, North Kelly County, North Leonard County, North Mariana County, Permit Keys, Port Gellhorn, Richard Barebone National Park, Shoeless Keys, South Kelly County, South Leonard County, South Vice-Dale County, Southwest Lummox County, Southwind, VCIA, Vice Beach, Vice City, Waning Sands, Watson Bay, West Vice-Dale County, Wild Hog Point

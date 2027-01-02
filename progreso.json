@@ -1,5 +1,5 @@
 {
- "guardado_utc": "2026-12-30 20:18",
+ "guardado_utc": "2026-12-30 20:28",
  "guardado_en": "(Autoguardado) Fardo a fardo",
  "historia_porcentaje": 65.34,
  "total_100_porcentaje": 56.68,
@@ -14,7 +14,7 @@
   {
    "nombre": "Tareas opcionales",
    "nombre_en_juego": "OPTIONAL TASKS COMPLETED",
-   "hecho": 106,
+   "hecho": 107,
    "total": 100,
    "porcentaje": 100.0
   },
@@ -231,9 +231,9 @@
   {
    "nombre": "Vehículos (modelos base)",
    "nombre_en_juego": "BASE MODEL VEHICLES",
-   "hecho": 163,
+   "hecho": 164,
    "total": 200,
-   "porcentaje": 81.5
+   "porcentaje": 82.0
   },
   {
    "nombre": "Armas",
@@ -664,6 +664,11 @@
   {
    "titulo": "Join a Street Race",
    "capitulo": 3,
+   "estado": "done"
+  },
+  {
+   "titulo": "The Last Mile: Passing the Torch",
+   "capitulo": 4,
    "estado": "done"
   },
   {
@@ -1440,6 +1445,7 @@
  "zonas_visitadas": [
   "Abismo Key",
   "Ambrosia",
+  "Bel Point",
   "Belville",
   "Bobcat Key",
   "Buckskin Swamp",
